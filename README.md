@@ -33,8 +33,8 @@
 ## 📊 Mis estadísticas en GitHub
 <div align="center">
 
-![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=TU_USERNAME&show_icons=true&theme=radical&hide_border=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USERNAME&layout=compact&theme=radical&hide_border=true)
+![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Gabrielgettoo10&show_icons=true&theme=radical&hide_border=true)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrielgettoo10&layout=compact&theme=radical&hide_border=true)
 
 </div>
 
@@ -43,7 +43,9 @@
 ## 📫 Contacto
 ✉️ Email: `gabrielgarino10@gmail.com`  
 📍 San Rafael, Mendoza, Argentina  
-🐙 GitHub: [github.com/Gabrielgettoo10](https://github.com/Gabrielgettoo10)  
+🐙 GitHub: [github.com/Gabrielgettoo10](https://github.com/Gabrielgettoo10) 
+   [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabi_garino_/)  
+   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-garino-116337329/)
 
 ---
 
