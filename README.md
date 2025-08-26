@@ -41,10 +41,15 @@
 ---
 
 ## 📫 Contacto
+
 ✉️ Email: `gabrielgarino10@gmail.com`  
+
 📍 San Rafael, Mendoza, Argentina  
+
 🐙 GitHub: [github.com/Gabrielgettoo10](https://github.com/Gabrielgettoo10) 
+   
    [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabi_garino_/)  
+   
    [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-garino-116337329/)
 
 ---
