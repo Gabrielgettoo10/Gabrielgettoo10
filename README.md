@@ -6,7 +6,7 @@
 ## 🚀 Sobre mí
 - 🎓 Estudiante de **Tecnicatura Universitaria en Programación (UTN FRSR)**  
 - 💻 Apasionado por el **desarrollo web**, la **lógica de programación** y el aprendizaje constante  
-- ⚙️ Conocimientos en **reparación y armado de PCs**, electrónica básica y optimización de sistemas  
+- ⚙️ Conocimientos en **reparación y armado de computación**, electrónica, optimización y rendimiento de sistemas  
 - 🌱 En continuo crecimiento en **JavaScript, Python, Java** y frameworks modernos  
 
 ---
